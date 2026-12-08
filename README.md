@@ -7,6 +7,14 @@
 
 ---
 
+## 🚀 一键部署 / One-click Deploy
+
+- **Windows**：解压后，在本目录右键 `deploy.ps1` →「使用 PowerShell 运行」，脚本会自动把插件装进你的 DSH profile 并登记插件行，重启即生效。
+- **Windows (EN)**: unzip, right-click `deploy.ps1` → "Run with PowerShell". It auto-installs the plugin into your DSH profile and registers the row; restart to take effect.
+- 手动部署 / Manual deploy：见下方各语言说明（把 `dsh-appearance-kit/` 放进 `assets/plugins/` 并在 `cordis.patch.yml` 加行）。
+
+---
+
 ## 简体中文
 
 这是给 DeepSeek Harness Web（dsh web）的外观插件，永久挂载、可分享。包含：
