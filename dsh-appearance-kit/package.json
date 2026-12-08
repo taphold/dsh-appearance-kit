@@ -1,0 +1,39 @@
+{
+  "name": "dsh-appearance-kit",
+  "version": "1.0.0",
+  "description": "外观主题套件 + 背景文字（时钟/一句话）：深蓝/浅蓝/樱花粉/土豪金/彩色动态/跟随系统，自定义 13 项配色，以及叠加在基础背景上的时钟或用户书写的一句话。默认深蓝 + 时钟开启。",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "appearance",
+    "clock",
+    "phrase",
+    "web-ui"
+  ]
+}

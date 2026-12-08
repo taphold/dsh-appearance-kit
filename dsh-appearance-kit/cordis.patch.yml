@@ -1,0 +1,6 @@
+# dsh-appearance-kit bundle patch: mount the appearance/clock/phrase plugin row.
+# The row name must match this package name; remove this file's insert block
+# (or drop the bundle from the profile bundles list) to uninstall.
+- insert:
+    - id: appearance-kit
+      name: 'dsh-appearance-kit'

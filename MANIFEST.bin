@@ -1,0 +1,51 @@
+dsh{
+  "schema": "dsh-appearance-kit-manifest/1",
+  "name": "dsh-appearance-kit",
+  "version": "1.0.0",
+  "kind": "dsh.client bundle",
+  "platform": "web",
+  "description": {
+    "zh": "澶栬涓婚濂椾欢 + 鑳屾櫙鏂囧瓧锛堟椂閽?涓€鍙ヨ瘽锛夛紝鐢ㄤ簬 DeepSeek Harness Web",
+    "en": "Appearance theme kit + background text (clock/phrase) for DeepSeek Harness Web"
+  },
+  "entry": {
+    "host": "lib/index.js",
+    "client": "lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "services": ["theme", "slots"],
+  "features": {
+    "themes": ["blue", "light-blue", "sakura-pink", "gold", "rainbow", "system"],
+    "defaultTheme": "blue",
+    "customColors": 13,
+    "background": ["clock", "phrase", "none"],
+    "defaultBackground": "clock"
+  },
+  "install": {
+    "steps": [
+      "copy dsh-appearance-kit/ into assets/plugins/",
+      "append insert row (id=appearance-kit, name=dsh-appearance-kit) to profile cordis.patch.yml",
+      "restart the service"
+    ]
+  },
+  "credits": {
+    "author": "AI (DeepSeek)",
+    "authorKind": "artificial-intelligence",
+    "requester": "a bored human",
+    "requesterNote": {
+      "zh": "闂插嚭灞佹潵璁?AI 鍐欑殑",
+      "en": "asked an AI to write this out of sheer boredom"
+    }
+  }
+}
